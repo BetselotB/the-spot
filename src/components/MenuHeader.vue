@@ -37,7 +37,7 @@ const clearSearch = () => {
   <header class="header">
     <div class="brand-row">
       <div class="brand-info">
-        <h1 class="brand-title">the-spot</h1>
+        <RouterLink to="/" class="brand-title">the-spot</RouterLink>
         <span class="brand-tag">Menu</span>
       </div>
       <div class="status-info">
@@ -98,6 +98,7 @@ const clearSearch = () => {
   letter-spacing: 0.02em;
   color: var(--text-primary);
   line-height: 1;
+  text-decoration: none;
 }
 
 .brand-tag {
