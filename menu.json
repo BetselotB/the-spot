@@ -1,0 +1,242 @@
+{
+  "b1": {
+    "name": "Cheese Burger",
+    "price": 600,
+    "available": true
+  },
+  "b2": {
+    "name": "Double Cheese Burger",
+    "price": 700,
+    "available": true
+  },
+  "b3": {
+    "name": "Special Burger",
+    "price": 800,
+    "available": true
+  },
+  "w1": {
+    "name": "Chicken Burrito",
+    "price": 750,
+    "available": true
+  },
+  "w2": {
+    "name": "Beef Burrito",
+    "price": 700,
+    "available": true
+  },
+  "w3": {
+    "name": "Chicken Wrap / Shawarma",
+    "price": 600,
+    "available": true
+  },
+  "w4": {
+    "name": "Beef Wrap / Shawarma",
+    "price": 600,
+    "available": true
+  },
+  "w5": {
+    "name": "Tuna Wrap",
+    "price": 600,
+    "available": true
+  },
+  "w6": {
+    "name": "Egg Wrap",
+    "price": 350,
+    "available": true
+  },
+  "w7": {
+    "name": "Egg Cheese Wrap",
+    "price": 400,
+    "available": true
+  },
+  "w8": {
+    "name": "Special Fetira",
+    "price": 300,
+    "available": true
+  },
+  "w9": {
+    "name": "Special Chechebsa",
+    "price": 350,
+    "available": true
+  },
+  "f1": {
+    "name": "Vegetable Wrap",
+    "price": 450,
+    "available": true
+  },
+  "f2": {
+    "name": "Soya Wrap",
+    "price": 500,
+    "available": true
+  },
+  "f3": {
+    "name": "Normal Fetira with Honey",
+    "price": 250,
+    "available": true
+  },
+  "f4": {
+    "name": "Chechebsa",
+    "price": 300,
+    "available": true
+  },
+  "h1": {
+    "name": "Coffee",
+    "price": 100,
+    "available": true
+  },
+  "h2": {
+    "name": "Double Coffee",
+    "price": 200,
+    "available": true
+  },
+  "h3": {
+    "name": "Tea",
+    "price": 60,
+    "available": true
+  },
+  "h4": {
+    "name": "Machiato",
+    "price": 120,
+    "available": true
+  },
+  "h5": {
+    "name": "Double Machiato",
+    "price": 200,
+    "available": true
+  },
+  "h6": {
+    "name": "Cafe Latte",
+    "price": 200,
+    "available": true
+  },
+  "h7": {
+    "name": "Milk",
+    "price": 150,
+    "available": true
+  },
+  "h8": {
+    "name": "Coffee + Tea",
+    "price": 100,
+    "available": true
+  },
+  "h9": {
+    "name": "Lemon Tea",
+    "price": 80,
+    "available": true
+  },
+  "h10": {
+    "name": "Ginger Tea",
+    "price": 80,
+    "available": true
+  },
+  "h11": {
+    "name": "Ginger with Honey",
+    "price": 90,
+    "available": true
+  },
+  "h12": {
+    "name": "Special Tea",
+    "price": 200,
+    "available": true
+  },
+  "h13": {
+    "name": "Capuccino",
+    "price": 200,
+    "available": true
+  },
+  "h14": {
+    "name": "Hot Chocolate",
+    "price": 200,
+    "available": true
+  },
+  "h15": {
+    "name": "Matcha Latte",
+    "price": 200,
+    "available": true
+  },
+  "i1": {
+    "name": "Iced Latte",
+    "price": 250,
+    "available": true
+  },
+  "i2": {
+    "name": "Iced Tea",
+    "price": 200,
+    "available": true
+  },
+  "i3": {
+    "name": "Iced Coffee",
+    "price": 200,
+    "available": true
+  },
+  "i4": {
+    "name": "Iced Matcha Latte",
+    "price": 250,
+    "available": true
+  },
+  "m1": {
+    "name": "Classic Mojito",
+    "price": 250,
+    "available": true
+  },
+  "m2": {
+    "name": "Strawberry Mojito",
+    "price": 250,
+    "available": true
+  },
+  "j1": {
+    "name": "Avocado Juice",
+    "price": 200,
+    "available": true
+  },
+  "j2": {
+    "name": "Mango Juice",
+    "price": 200,
+    "available": true
+  },
+  "j3": {
+    "name": "Avocado Milkshake",
+    "price": 250,
+    "available": true
+  },
+  "j4": {
+    "name": "Mango Milkshake",
+    "price": 250,
+    "available": true
+  },
+  "j5": {
+    "name": "Special Juice",
+    "price": 300,
+    "available": true
+  },
+  "s1": {
+    "name": "Coca-Cola soft drink",
+    "price": 100,
+    "available": true
+  },
+  "s2": {
+    "name": "Sprite soft drink",
+    "price": 100,
+    "available": true
+  },
+  "s3": {
+    "name": "Fanta soft drink",
+    "price": 100,
+    "available": true
+  },
+  "s4": {
+    "name": "Merinda soft drink",
+    "price": 100,
+    "available": true
+  },
+  "wt1": {
+    "name": "Water 1/2 Litre",
+    "price": 40,
+    "available": true
+  },
+  "wt2": {
+    "name": "Water 1 Litre",
+    "price": 70,
+    "available": true
+  }
+}
